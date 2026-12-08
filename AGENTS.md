@@ -147,6 +147,10 @@ Les messages de commit doivent imperativement concilier le formalisme du standar
 ## 11. Gouvernance Linear : Etancheite MOA, Style Fonctionnel et Labels Stricts
 
 L'espace Linear etant accessible aux enseignants evaluateurs, il est soumis aux memes regles d'etancheite absolue que les depots de code GitLab :
+0. **Regle Ticket-First & Distinction Nouveau vs Existant (Zero Modification Brute)** :
+   * **Interdiction de modification brute** : Aucune modification de code, de test, de CI ou d'infrastructure ne doit etre engagee sans rattachement explicite a un ticket Linear conforme (expliquant ce qui change et pourquoi).
+   * **Modification nouvelle** : Si le besoin apporte une evolution nouvelle ou ouvre un chantier distinct hors perimetre des tickets actifs (ou apres cloture d'un ticket precedent), creer imperativement un **nouveau ticket Linear** avant de coder.
+   * **Perimetre d'un ticket existant** : Si le code rentre directement dans le cadre d'un ticket deja existant (notamment un ticket ouvert, `A faire` ou `En cours`), **ne pas creer de doublon** ; considerer ce travail dans le ticket existant et mettre a jour sa fiche fonctionnelle si necessaire.
 1. **Zero Trace Agentique ou Organisationnelle Interne** : Interdiction absolue de mentionner des ressources internes d'IA, methodes de test nommees ("Dan Luu"), prompts, cockpit de gouvernance ou la separation entre deux depots Git dans les titres, descriptions ou commentaires Linear.
 2. **Contenu 100 % Fonctionnel (Zero Reference de Code)** : Les fiches de tickets Linear doivent decrire exclusivement le besoin metier, les regles de gestion, le comportement attendu ("Ce qui a ete realise" / "Ce qu'il y a a faire") dans un style direct et sobre d'etudiant M2 MIAGE. Interdiction de citer des noms de classes Java, packages, annotations techniques (`@DataJpaTest`, etc.) ou signatures de methodes.
 3. **Triptyque Strict des Etiquettes Colorees** : Chaque ticket actif porte exclusivement trois labels maximum :
@@ -161,7 +165,7 @@ L'espace Linear etant accessible aux enseignants evaluateurs, il est soumis aux 
 
 Une fois l'infrastructure GitLab configuree (branches protegees et `dev` creee sur les 5 depots du groupe `glop-garik-2026`) :
 1. **Zero Push Direct sur `main`** : La branche `main` represente l'etat stable de demonstration / production et n'est alimentee que par Merge Request validee depuis `dev`.
-2. **Branches Isolees par Ticket** : Tout developpement s'effectue sur une branche dediee (`feat/<id-ticket>-<resume>`) puis fait l'objet d'une Merge Request vers `dev` avec pipeline CI/CD au vert et relecture croisee par un pair.
+2. **Branches Isolees par Ticket et MR vers `dev` Obligatoire** : Tout developpement, correctif ou ajout de test s'effectue exclusivement sur une branche dediee liee au ticket Linear concerne (`feat/<id-ticket>-<resume>`, `fix/<id-ticket>-<resume>`, `test/<id-ticket>-<resume>`), puis fait l'objet d'une Merge Request vers `dev` avec verification locale, pipeline CI/CD au vert et relecture croisee par un pair.
 
 
 

@@ -215,6 +215,487 @@
   "issues": {
     "nodes": [
       {
+        "id": "906c69bb-7223-44c4-922d-a151fd2f5be5",
+        "identifier": "PRO-76",
+        "title": "[DEVOPS-07] Verification automatisee de la rejouabilite du jeu de donnees de demonstration",
+        "description": "### Besoin metier et pourquoi ce changement\n\nLa preparation de l'environnement de demonstration doit pouvoir etre rejouee de maniere repetee avant les soutenances et tests d'integration sans generer d'erreurs ni de donnees en double.\n\n---\n\n### Changements fonctionnels a apporter\n\n* Mettre en place une verification automatisee attestant que le script d'initialisation de demonstration reste rejouable lorsque les comptes, boutiques et articles existent deja.\n* Integrer cette verification dans la chaine d'integration continue du depot plateforme afin de detecter toute regression avant deploiement.",
+        "estimate": 1,
+        "priority": 0,
+        "state": {
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
+        },
+        "assignee": {
+          "id": "fe7c4534-dd68-4778-a718-048612a4e071",
+          "displayName": "khalil",
+          "email": "khalil.mailgeneral@gmail.com"
+        },
+        "labels": {
+          "nodes": [
+            {
+              "id": "ebca7aad-2566-4c76-9b8e-f9bc14d44c0a",
+              "name": "service:platform",
+              "color": "#0284c7"
+            },
+            {
+              "id": "652a9adf-b1f8-4b42-9cc6-3c3a8c90a726",
+              "name": "DevOps",
+              "color": "#d97706"
+            },
+            {
+              "id": "48dfa844-b58d-4a3c-912c-e90ed66af7a8",
+              "name": "Sprint 2",
+              "color": "#7c3aed"
+            }
+          ]
+        }
+      },
+      {
+        "id": "fa6d1502-d713-46cf-9d68-f2071bbf9689",
+        "identifier": "PRO-75",
+        "title": "[US-03-T05] Certification bout-en-bout du rattachement boutique-gerant et controle d'acces",
+        "description": "### Besoin metier et pourquoi ce changement\n\nLe controle d'acces et le rattachement d'un gerant unique a sa boutique sont actuellement verifies avec un comportement simule. Une verification complete sur base relationnelle reelle est necessaire pour garantir l'etancheite entre commercants avant la mise en production.\n\n---\n\n### Changements fonctionnels a apporter\n\n* Certifier le rejet de l'attribution d'un gerant lorsque l'appelant ne possede pas les droits administrateur requis.\n* Verifier la sauvegarde reelle de l'adresse courriel normalisee et sa restitution fiable lors de la connexion du commercant.\n* Verifier qu'un conflit metier explicite est leve si un meme gerant tente d'etre rattache a une seconde boutique distincte, ainsi que le signalement d'absence de boutique pour un compte non rattache.",
+        "estimate": 1,
+        "priority": 0,
+        "state": {
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
+        },
+        "assignee": {
+          "id": "fe7c4534-dd68-4778-a718-048612a4e071",
+          "displayName": "khalil",
+          "email": "khalil.mailgeneral@gmail.com"
+        },
+        "labels": {
+          "nodes": [
+            {
+              "id": "9c61d6d1-72af-4470-a479-201bcfe2c69b",
+              "name": "service:catalog",
+              "color": "#0f7830"
+            },
+            {
+              "id": "b62add7e-771a-4c72-8853-47bc4e34a12a",
+              "name": "US-03",
+              "color": "#10b981"
+            },
+            {
+              "id": "48dfa844-b58d-4a3c-912c-e90ed66af7a8",
+              "name": "Sprint 2",
+              "color": "#7c3aed"
+            }
+          ]
+        }
+      },
+      {
+        "id": "c2cd780d-0fd2-4fed-869b-f41a5cf4663f",
+        "identifier": "PRO-74",
+        "title": "[US-10-T05] Certification bout-en-bout du retrait partiel multi-boutiques et du QR Code",
+        "description": "### Besoin metier et pourquoi ce changement\n\nLa validation de remise des articles en boutique est actuellement verifiee uniquement avec des dependances simulees. Avant deploiement, il est indispensable de certifier en conditions reelles la persistance des retraits partiels multi-boutiques et le controle d'authenticite du code QR pour prevenir toute regression de cloture prematuree ou de double retrait.\n\n---\n\n### Changements fonctionnels a apporter\n\n* Certifier sur base relationnelle reelle qu'une signature QR falsifiee est systematiquement rejetee.\n* Verifier que le retrait chez un premier commercant marque uniquement ses articles comme remis tout en maintenant la commande active pour les boutiques restantes.\n* Verifier qu'un double retrait dans une meme boutique et qu'une tentative de validation par une boutique etrangere a la commande sont refuses.\n* Verifier que la validation chez le dernier commercant cloture automatiquement la commande globale.",
+        "estimate": 2,
+        "priority": 0,
+        "state": {
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
+        },
+        "assignee": {
+          "id": "fe7c4534-dd68-4778-a718-048612a4e071",
+          "displayName": "khalil",
+          "email": "khalil.mailgeneral@gmail.com"
+        },
+        "labels": {
+          "nodes": [
+            {
+              "id": "aefcbc40-7574-4b6b-a279-50c87f34ca23",
+              "name": "service:cart-order",
+              "color": "#e2843b"
+            },
+            {
+              "id": "dbc1ea40-a83c-4b62-989e-2545dbffe530",
+              "name": "US-10",
+              "color": "#8b5cf6"
+            },
+            {
+              "id": "48dfa844-b58d-4a3c-912c-e90ed66af7a8",
+              "name": "Sprint 2",
+              "color": "#7c3aed"
+            }
+          ]
+        }
+      },
+      {
+        "id": "2a4d0fcc-e0f6-4ffd-a36a-eef87b94bd8c",
+        "identifier": "PRO-73",
+        "title": "[US-11-T06] Verification automatisee des parcours critiques client et commercant",
+        "description": "### Besoin metier et pourquoi ce changement\n\nL'interface web ne dispose d'aucune verification automatisee lors des integrations dans le depot, ce qui expose les parcours critiques (connexion cloisonnee, panier multi-boutiques, paiement distribue et comptoir commercant) aux regressions avant mise en deploiement.\n\n---\n\n### Changements fonctionnels a apporter\n\n* Mettre en place une batterie de verifications automatisees couvrant les parcours coeur metier de l'interface web, executee systematiquement dans la chaine d'integration continue.\n* Verifier l'isolation des sessions client et commercant, le chargement automatique de la boutique rattachee au commercant et le blocage explicite lorsqu'aucune boutique n'est associee.\n* Verifier le regroupement du panier multi-boutiques, la remise a zero apres commande validee et l'affichage clair du message de rollback en cas de refus bancaire ou d'indisponibilite de stock.\n* Verifier le filtrage des commandes au comptoir commercant, le rejet des codes de retrait errones et l'independance des validations boutique par boutique.\n\n---\n\n### Criteres d'acceptation\n\n* La chaine d'integration continue execute automatiquement l'ensemble des verifications fonctionnelles de l'interface web et bloque toute fusion en cas d'echec.",
+        "estimate": 2,
+        "priority": 0,
+        "state": {
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
+        },
+        "assignee": {
+          "id": "fe7c4534-dd68-4778-a718-048612a4e071",
+          "displayName": "khalil",
+          "email": "khalil.mailgeneral@gmail.com"
+        },
+        "labels": {
+          "nodes": [
+            {
+              "id": "d8eb7608-d31c-42be-96a4-ee4f17e77594",
+              "name": "service:gateway-frontend",
+              "color": "#26b5ce"
+            },
+            {
+              "id": "e8467a18-1c67-4517-b2ed-f4835935cd95",
+              "name": "US-11",
+              "color": "#a855f7"
+            },
+            {
+              "id": "48dfa844-b58d-4a3c-912c-e90ed66af7a8",
+              "name": "Sprint 2",
+              "color": "#7c3aed"
+            }
+          ]
+        }
+      },
+      {
+        "id": "ac5833b3-eefd-4f22-93af-7a437b21c420",
+        "identifier": "PRO-72",
+        "title": "[US-11-T05] Page Profil Client (Infos & Commandes par Boutique), References Lisibles et Ergonomie UI",
+        "description": "### Besoin metier et valeur utilisateur\n\nOffrir au client connecte un espace personnel complet lui permettant de consulter ses informations de compte et de suivre l'avancement exact de ses retraits boutique par boutique, tout en soignant la lisibilite des references et le confort visuel de l'application.\n\n---\n\n### Perimetre fonctionnel\n\n1. **Page Mon Profil et Mes Commandes**\n   * Consultation des informations personnelles du compte client (nom d'affichage, adresse email, profil citoyen, ville).\n   * Historique des commandes distingue entre les commandes en cours de retrait et les commandes terminees.\n   * Pour chaque commande multi-boutiques, affichage detaille boutique par boutique indiquant clairement ce qui a deja ete recupere et ce qu'il reste a retirer chez les autres commercants, ainsi que le code de retrait a presenter au comptoir.\n2. **Lisibilite des references de commande et retrait**\n   * Remplacement des identifiants techniques longs par une reference commande courte et lisible sur tous les ecrans client et commercant.\n   * Conservation d'un parcours de remise simple au comptoir base sur la saisie du code de retrait client.\n3. **Confort visuel et ergonomie d'interaction**\n   * Affichage systematique du curseur main sur tous les boutons et controles actifs, et curseur interdit sur les actions desactivees.\n   * Harmonisation des effets visuels au survol sur les cartes produits, commerces et boutons d'action.\n   * Actualisation automatique des informations affichees lorsqu'on revient sur un onglet ouvert.\n\n---\n\n### Criteres d'acceptation\n\n* Le client retrouve dans son profil toutes ses commandes passees, son code de retrait et le statut individuel de chaque boutique (retire vs a retirer).\n* Aucun identifiant technique brut n'apparait en titre de commande cote client ni cote commercant.\n* Tous les elements cliquables presentent un curseur adapte et un retour visuel au survol.",
+        "estimate": 3,
+        "priority": 0,
+        "state": {
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
+        },
+        "assignee": {
+          "id": "fe7c4534-dd68-4778-a718-048612a4e071",
+          "displayName": "khalil",
+          "email": "khalil.mailgeneral@gmail.com"
+        },
+        "labels": {
+          "nodes": [
+            {
+              "id": "d8eb7608-d31c-42be-96a4-ee4f17e77594",
+              "name": "service:gateway-frontend",
+              "color": "#26b5ce"
+            },
+            {
+              "id": "e8467a18-1c67-4517-b2ed-f4835935cd95",
+              "name": "US-11",
+              "color": "#a855f7"
+            },
+            {
+              "id": "48dfa844-b58d-4a3c-912c-e90ed66af7a8",
+              "name": "Sprint 2",
+              "color": "#7c3aed"
+            }
+          ]
+        }
+      },
+      {
+        "id": "3416a9dc-6eb3-4092-8d5f-d2571e48fd04",
+        "identifier": "PRO-71",
+        "title": "[US-10-T04] Suivi et Validation des Retraits Boutique par Boutique sur une Commande Groupee",
+        "description": "### Besoin metier et valeur utilisateur\n\nLorsqu'un client passe une commande regroupant des articles dans plusieurs commerces du centre-ville, il se deplace physiquement dans chaque boutique l'une apres l'autre pour retirer ses achats.\n\nChaque commercant doit donc pouvoir valider uniquement la remise des articles de sa propre boutique sans cloturer prematurement le reste de la commande chez les autres commercants.\n\n---\n\n### Regles de gestion\n\n1. **Validation isolee par boutique**\n   * Lorsqu'un commercant valide le code de retrait presente par le client, seuls les articles appartenant a sa boutique passent a l'etat remis, avec l'heure de remise.\n   * Les articles commandes chez les autres commercants du meme panier demeurent en attente de retrait dans leurs boutiques respectives.\n2. **Protection contre la double remise et les erreurs**\n   * Un commercant ne peut pas valider une seconde fois un lot deja remis dans sa boutique.\n   * Un commercant qui ne fait pas partie de la commande ne peut effectuer aucune validation sur celle-ci.\n3. **Cloture globale automatique**\n   * La commande globale du client passe a l'etat entierement retire uniquement lorsque toutes les boutiques concernees ont remis leur part respective.\n\n---\n\n### Criteres d'acceptation\n\n* Sur une commande couvrant deux boutiques, la validation chez la premiere marque uniquement sa part comme remise ; la seconde boutique voit toujours sa part a preparer et remettre.\n* Lorsque la seconde boutique valide a son tour la remise, la commande globale est cloturee.\n* Toute tentative de double validation au sein d'une meme boutique est bloquee avec un message clair.",
+        "estimate": 2,
+        "priority": 0,
+        "state": {
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
+        },
+        "assignee": {
+          "id": "fe7c4534-dd68-4778-a718-048612a4e071",
+          "displayName": "khalil",
+          "email": "khalil.mailgeneral@gmail.com"
+        },
+        "labels": {
+          "nodes": [
+            {
+              "id": "aefcbc40-7574-4b6b-a279-50c87f34ca23",
+              "name": "service:cart-order",
+              "color": "#e2843b"
+            },
+            {
+              "id": "dbc1ea40-a83c-4b62-989e-2545dbffe530",
+              "name": "US-10",
+              "color": "#8b5cf6"
+            },
+            {
+              "id": "48dfa844-b58d-4a3c-912c-e90ed66af7a8",
+              "name": "Sprint 2",
+              "color": "#7c3aed"
+            }
+          ]
+        }
+      },
+      {
+        "id": "13b4ede2-fbab-47c6-b52a-0384177b8c9b",
+        "identifier": "PRO-70",
+        "title": "[US-03-T04] Rattachement Exclusif d'une Boutique a son Compte Commercant Titulaire",
+        "description": "### Besoin metier et valeur utilisateur\n\nGarantir l'etancheite commerciale stricte entre les boutiques partenaires de la plateforme : chaque commerce actif doit etre rattache de maniere unique au compte de son gerant titulaire.\n\nAinsi, lorsqu'un commercant se connecte a son espace, le systeme identifie automatiquement son commerce et lui interdit tout acces aux stocks ou aux commandes d'une autre boutique.\n\n---\n\n### Regles de gestion\n\n1. **Unicite du rattachement**\n   * Une boutique ne peut avoir qu'un seul compte commercant titulaire.\n   * Un compte commercant titulaire est rattache a une seule boutique.\n2. **Controle d'attribution**\n   * Seul un profil habilite d'administration (association des commercants ou administrateur plateforme) peut attribuer ou modifier le titulaire d'une boutique.\n3. **Resolution a la connexion**\n   * Lorsqu'un commercant s'authentifie, la plateforme retrouve automatiquement sa boutique a partir de son adresse email professionnelle.\n   * Si aucune boutique n'est associee a ce compte, l'acces a la gestion de boutique est refuse avec un message explicite.\n\n---\n\n### Criteres d'acceptation\n\n* L'attribution d'un gerant a une boutique active est enregistree durablement et refuse tout doublon sur une autre boutique.\n* Une tentative d'attribution par un utilisateur non habilite est rejetee.\n* La recherche par adresse email du gerant retourne exclusivement la fiche de sa propre boutique.",
+        "estimate": 2,
+        "priority": 0,
+        "state": {
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
+        },
+        "assignee": {
+          "id": "fe7c4534-dd68-4778-a718-048612a4e071",
+          "displayName": "khalil",
+          "email": "khalil.mailgeneral@gmail.com"
+        },
+        "labels": {
+          "nodes": [
+            {
+              "id": "9c61d6d1-72af-4470-a479-201bcfe2c69b",
+              "name": "service:catalog",
+              "color": "#0f7830"
+            },
+            {
+              "id": "b62add7e-771a-4c72-8853-47bc4e34a12a",
+              "name": "US-03",
+              "color": "#10b981"
+            },
+            {
+              "id": "48dfa844-b58d-4a3c-912c-e90ed66af7a8",
+              "name": "Sprint 2",
+              "color": "#7c3aed"
+            }
+          ]
+        }
+      },
+      {
+        "id": "064ffc30-b2c1-40d5-b66c-8d3905fae019",
+        "identifier": "PRO-69",
+        "title": "[US-11-T05] Page Profil Client (Infos & Commandes par Boutique), References Lisibles et Ergonomie UI",
+        "description": "### Besoin metier et valeur utilisateur\n\nOffrir aux clients connectes un espace personnel regroupant leurs informations et le suivi detaille de leurs commandes boutique par boutique, tout en soignant la lisibilite des references et le confort visuel d'interaction.\n\n---\n\n### Regles de gestion et comportement attendu\n\n1. **Page Profil Client et suivi des retraits par boutique**\n   * L'espace client propose une vue Profil presentant les informations du compte connecte ainsi que l'historique de ses commandes.\n   * Pour chaque commande multi-boutiques, le client visualise clairement quelles boutiques ont deja remis leurs articles et chez quelles boutiques il lui reste a se presenter, avec son code de retrait.\n2. **References lisibles et ergonomie visuelle**\n   * Les identifiants techniques longs sont remplaces sur tous les ecrans (client et commercant) par une reference de commande courte et professionnelle, accompagnee du seul code de retrait en boutique.\n   * Tous les boutons et elements cliquables actifs presentent un curseur main et une reaction visuelle nette au survol.\n\n---\n\n### Criteres d'acceptation\n\n* Le client retrouve dans son profil toutes ses commandes passees, leur code de retrait et l'etat d'avancement boutique par boutique.\n* Aucun identifiant technique brut n'apparait dans les titres de commande.\n* L'ensemble des boutons actifs dispose d'un curseur main et d'un etat de survol coherent.",
+        "estimate": 2,
+        "priority": 0,
+        "state": {
+          "id": "36ddcaa3-1107-409d-93a9-a862e18caf92",
+          "name": "Canceled",
+          "type": "canceled"
+        },
+        "assignee": {
+          "id": "fe7c4534-dd68-4778-a718-048612a4e071",
+          "displayName": "khalil",
+          "email": "khalil.mailgeneral@gmail.com"
+        },
+        "labels": {
+          "nodes": [
+            {
+              "id": "d8eb7608-d31c-42be-96a4-ee4f17e77594",
+              "name": "service:gateway-frontend",
+              "color": "#26b5ce"
+            },
+            {
+              "id": "e8467a18-1c67-4517-b2ed-f4835935cd95",
+              "name": "US-11",
+              "color": "#a855f7"
+            },
+            {
+              "id": "48dfa844-b58d-4a3c-912c-e90ed66af7a8",
+              "name": "Sprint 2",
+              "color": "#7c3aed"
+            }
+          ]
+        }
+      },
+      {
+        "id": "e639d9b4-282e-4fb7-a1fe-04702a430425",
+        "identifier": "PRO-68",
+        "title": "[US-10-T04] Suivi et Validation des Retraits Boutique par Boutique sur une Commande Groupee",
+        "description": "### Besoin metier et valeur utilisateur\n\nDans le cadre d'un panier groupe multi-commerces, le client effectue sa tournee physique boutique par boutique. La remise des articles chez un premier commercant ne doit pas cloturer la commande chez les autres commercants ou le client ne s'est pas encore rendu.\n\n---\n\n### Regles de gestion et comportement attendu\n\n1. **Validation de remise independante par boutique**\n   * Chaque commercant valide uniquement la remise des articles appartenant a sa boutique lorsque le client presente son code de retrait.\n   * Un meme lot boutique ne peut pas etre valide deux fois.\n   * Un commercant qui ne fait pas partie de la commande ne peut effectuer aucune validation sur celle-ci.\n2. **Cloture globale automatique**\n   * Tant qu'au moins une boutique de la commande n'a pas remis ses articles, la commande reste active pour les retraits restants.\n   * Des que la derniere boutique concernee valide sa remise, la commande globale passe automatiquement a l'etat entierement retire.\n\n---\n\n### Criteres d'acceptation\n\n* Sur une commande couvrant la Boutique A et la Boutique B, la validation chez A marque uniquement les articles de A comme remis ; la Boutique B voit toujours ses articles a preparer et remettre.\n* Lorsque la Boutique B valide a son tour la remise, la commande complete est marquee comme entierement retiree.\n* Toute seconde tentative de validation chez une boutique ayant deja remis ses articles est refusee.",
+        "estimate": 3,
+        "priority": 0,
+        "state": {
+          "id": "36ddcaa3-1107-409d-93a9-a862e18caf92",
+          "name": "Canceled",
+          "type": "canceled"
+        },
+        "assignee": {
+          "id": "fe7c4534-dd68-4778-a718-048612a4e071",
+          "displayName": "khalil",
+          "email": "khalil.mailgeneral@gmail.com"
+        },
+        "labels": {
+          "nodes": [
+            {
+              "id": "aefcbc40-7574-4b6b-a279-50c87f34ca23",
+              "name": "service:cart-order",
+              "color": "#e2843b"
+            },
+            {
+              "id": "dbc1ea40-a83c-4b62-989e-2545dbffe530",
+              "name": "US-10",
+              "color": "#8b5cf6"
+            },
+            {
+              "id": "48dfa844-b58d-4a3c-912c-e90ed66af7a8",
+              "name": "Sprint 2",
+              "color": "#7c3aed"
+            }
+          ]
+        }
+      },
+      {
+        "id": "61d8ff96-ce17-4619-bc9e-cd644e0db865",
+        "identifier": "PRO-67",
+        "title": "[US-03-T04] Rattachement Exclusif d'une Boutique a son Compte Commercant Titulaire",
+        "description": "### Besoin metier et valeur utilisateur\n\nGarantir qu'un commercant connecte sur la plateforme n'ait acces qu'a son propre commerce, sans possibilite de consulter ou modifier l'activite d'une boutique voisine.\n\n---\n\n### Regles de gestion et comportement attendu\n\n1. **Attribution d'un gerant unique par boutique**\n   * Chaque boutique partenaire active peut etre associee a l'adresse email unique de son commercant titulaire lors de son conventionnement.\n   * Deux boutiques distinctes ne peuvent pas partager le meme compte titulaire dans ce perimetre.\n2. **Resolution automatique de la boutique a la connexion**\n   * Lorsqu'un commercant s'authentifie, la plateforme retrouve automatiquement l'unique boutique qui lui est rattachee afin d'ouvrir directement son espace de gestion (stocks et commandes).\n   * Si aucune boutique n'est rattachee au compte commercant, un message explicite en informe l'utilisateur.\n\n---\n\n### Criteres d'acceptation\n\n* L'association d'un compte commercant a une boutique est sauvegardee durablement.\n* La consultation par email titulaire retourne uniquement la fiche de la boutique correspondante.\n* Une recherche sur un email non rattache indique clairement qu'aucun commerce n'est associe.",
+        "estimate": 2,
+        "priority": 0,
+        "state": {
+          "id": "36ddcaa3-1107-409d-93a9-a862e18caf92",
+          "name": "Canceled",
+          "type": "canceled"
+        },
+        "assignee": {
+          "id": "fe7c4534-dd68-4778-a718-048612a4e071",
+          "displayName": "khalil",
+          "email": "khalil.mailgeneral@gmail.com"
+        },
+        "labels": {
+          "nodes": [
+            {
+              "id": "9c61d6d1-72af-4470-a479-201bcfe2c69b",
+              "name": "service:catalog",
+              "color": "#0f7830"
+            },
+            {
+              "id": "b62add7e-771a-4c72-8853-47bc4e34a12a",
+              "name": "US-03",
+              "color": "#10b981"
+            },
+            {
+              "id": "48dfa844-b58d-4a3c-912c-e90ed66af7a8",
+              "name": "Sprint 2",
+              "color": "#7c3aed"
+            }
+          ]
+        }
+      },
+      {
+        "id": "a30bff91-8fea-43ff-8730-40115d6d2255",
+        "identifier": "PRO-66",
+        "title": "[US-02-T04] Page de Connexion Reelle et Cloisonnement Strict des Sessions Client et Commercant",
+        "description": "### Besoin metier et valeur utilisateur\n\nOffrir un accueil naturel sur la vitrine publique des commerces tout en proposant une veritable page de connexion standard permettant a chaque client et a chaque commercant d'acceder uniquement a son propre espace de travail.\n\n---\n\n### Comportement attendu\n\n1. **Accueil public et bouton de connexion**\n   * A l'ouverture de l'application, la vitrine des commerces et le panier visiteur sont accessibles librement.\n   * Un bouton **Connexion / Inscription** dans la barre de navigation permet d'ouvrir la page de connexion (l'inscription fera l'objet d'un lot ulterieur).\n   * Si un visiteur tente de valider son panier sans etre authentifie, il est invite a se connecter tout en conservant les articles de son panier.\n2. **Page de connexion standard**\n   * L'utilisateur saisit son adresse email et son mot de passe pour acceder a la plateforme.\n   * Un message clair s'affiche en cas d'identifiants invalides.\n   * Aucun bouton de contournement ou mention artificielle de demonstration ne figure sur l'ecran.\n3. **Cloisonnement strict des espaces selon le profil**\n   * Un client connecte revient directement sur l'accueil avec acces a la vitrine, a son panier conserve et a son espace personnel (aucun acces a l'espace commercant).\n   * Un commercant connecte accede exclusivement a la gestion des stocks et des retraits de sa propre boutique (aucune visibilite sur les autres boutiques ni bascule vers un confrere).\n   * Chaque utilisateur peut se deconnecter proprement a tout moment pour revenir a l'accueil public.\n4. **Independance des sessions par onglet**\n   * Deux onglets distincts du navigateur peuvent maintenir simultanement des sessions differentes (par exemple un client d'un cote et deux commercants distincts de l'autre) sans conflit.\n\n---\n\n### Criteres d'acceptation\n\n* L'ouverture du site affiche directement l'accueil vitrine avec le bouton Connexion / Inscription dans la barre de navigation.\n* La connexion d'une commercante ouvre uniquement le tableau de bord de sa boutique attitree.\n* La connexion d'une cliente ramene sur la boutique avec son panier conserve et l'acces a son espace personnel.",
+        "estimate": 2,
+        "priority": 0,
+        "state": {
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
+        },
+        "assignee": {
+          "id": "fe7c4534-dd68-4778-a718-048612a4e071",
+          "displayName": "khalil",
+          "email": "khalil.mailgeneral@gmail.com"
+        },
+        "labels": {
+          "nodes": [
+            {
+              "id": "d8eb7608-d31c-42be-96a4-ee4f17e77594",
+              "name": "service:gateway-frontend",
+              "color": "#26b5ce"
+            },
+            {
+              "id": "193b5957-2ebf-4987-aef2-fe8d54617822",
+              "name": "US-02",
+              "color": "#ea580c"
+            },
+            {
+              "id": "48dfa844-b58d-4a3c-912c-e90ed66af7a8",
+              "name": "Sprint 2",
+              "color": "#7c3aed"
+            }
+          ]
+        }
+      },
+      {
+        "id": "d2acc7a4-8aae-461a-80dc-529e3b1ff4fa",
+        "identifier": "PRO-65",
+        "title": "[US-11-T03] Refonte de l'Interface Web Client/Commercant et Integration du Parcours Achat Multi-Boutiques",
+        "description": "### Objectif fonctionnel\n\nConcevoir l'interface web complete de demonstration Click & Collect et la raccorder aux services de catalogue, d'authentification et de commande transactionnelle multi-boutiques.\n\n---\n\n### Ce qui a ete realise\n\n1. **Vitrine citoyenne et parcours d'achat multi-boutiques**\n   * Conception de l'accueil, de la recherche par mot-cle ou rayon et de la vue fiches commercants.\n   * Gestion du panier regroupant des articles issus de plusieurs boutiques distinctes avec suivi des quantites disponibles.\n   * Branchement du tunnel de paiement reel avec option de simulation de refus bancaire pour demontrer la remise en rayon automatique en cas d'echec.\n2. **Interfaces commercant (stocks et retraits)**\n   * Creation de l'ecran de consultation et de pilotage des stocks boutique avec pastilles de disponibilite (epuise, stock faible).\n   * Creation du tableau de bord des commandes a preparer et de l'historique des remises, avec filtrage strict des articles appartenant au commercant.\n3. **Jeu de donnees de demonstration**\n   * Mise en place d'un scenario de donnees initiales pretes pour la demonstration (comptes citoyen et commercant, deux boutiques actives et leurs produits).",
+        "estimate": 5,
+        "priority": 0,
+        "state": {
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
+        },
+        "assignee": {
+          "id": "8690a512-7b8f-48df-97e2-7f6a6c0d4628",
+          "displayName": "saitalilyas",
+          "email": "saitalilyas@gmail.com"
+        },
+        "labels": {
+          "nodes": [
+            {
+              "id": "d8eb7608-d31c-42be-96a4-ee4f17e77594",
+              "name": "service:gateway-frontend",
+              "color": "#26b5ce"
+            },
+            {
+              "id": "e8467a18-1c67-4517-b2ed-f4835935cd95",
+              "name": "US-11",
+              "color": "#a855f7"
+            },
+            {
+              "id": "48dfa844-b58d-4a3c-912c-e90ed66af7a8",
+              "name": "Sprint 2",
+              "color": "#7c3aed"
+            }
+          ]
+        }
+      },
+      {
+        "id": "c221d4e0-cff9-40a3-a6c1-13ce3a7b37b8",
+        "identifier": "PRO-64",
+        "title": "[US-11-T04] Parcours Bout-en-Bout entre l'Interface Web, la Gestion des Stocks et le Retrait Commande",
+        "description": "### Besoin metier et valeur utilisateur\n\nAfin de permettre aux citoyens et aux commercants d'utiliser reellement la plateforme ShopLoc sans donnees fictives, l'ensemble des actions visibles dans l'espace client et dans l'espace commercant doit etre relie aux services metier et enregistre de maniere durable.\n\nL'objectif est qu'une modification de stock, un achat multi-boutiques ou une remise de commande en magasin restent conserves apres un rechargement de la page et soient visibles par tous les acteurs concernes.\n\n---\n\n### Ce qui doit fonctionner cote Commercant\n\n1. **Pilotage reel des stocks en boutique**\n   * Lorsque la commercante ajuste la quantite disponible d'un produit (via les boutons ou par saisie directe), le nouveau niveau de stock est sauvegarde durablement.\n   * En cas d'impossibilite d'enregistrement, l'ecran revient a la valeur precedente et informe clairement la commercante.\n   * Si une quantite disponible devient inferieure a ce que le client avait place dans son panier, le panier s'ajuste automatiquement pour eviter toute commande impossible.\n2. **Consultation des commandes en attente et de l'historique**\n   * Le tableau de bord des retraits affiche les vraies commandes passees pour la boutique concernee (et non des exemples figes).\n   * Le compteur de commandes a preparer se met a jour automatiquement apres chaque nouvel achat valide.\n3. **Validation fiable du retrait en boutique**\n   * Lorsqu'un client vient retirer ses achats et presente son justificatif de retrait (saisie ou scan), la plateforme controle l'authenticite de la demande avant de cloturer la commande.\n   * Une commande deja remise ne peut pas etre validee une seconde fois.\n   * Pendant le traitement de la remise, les clics multiples sont bloques et un message clair apparait en cas de rejet.\n\n---\n\n### Ce qui doit fonctionner cote Client\n\n1. **Coherence immediate apres commande**\n   * Apres validation d'un panier regroupant plusieurs boutiques, les stocks affiches et les commandes en attente cote commercant sont actualises a partir des donnees reelles.\n   * En cas de refus de paiement, la commande n'est pas confirmee et les stocks des commercants restent intacts.\n\n---\n\n### Criteres d'acceptation\n\n* **Persistance du stock** : Si la commercante passe le stock d'un article de 45 a 50 unites puis actualise son navigateur, le stock affiche reste 50.\n* **Suivi de commande** : Apres un achat client contenant des produits de la boutique, la nouvelle commande apparait immediatement dans l'onglet des retraits a preparer.\n* **Cloture du retrait** : Une fois la remise validee, la commande bascule dans l'historique des commandes remises et conserve cet etat apres actualisation de la page.\n* **Gestion d'erreur** : Un code de retrait errone ou une tentative de double validation est bloque avec un message explicite pour la commercante.",
+        "estimate": 2,
+        "priority": 0,
+        "state": {
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
+        },
+        "assignee": {
+          "id": "fe7c4534-dd68-4778-a718-048612a4e071",
+          "displayName": "khalil",
+          "email": "khalil.mailgeneral@gmail.com"
+        },
+        "labels": {
+          "nodes": [
+            {
+              "id": "d8eb7608-d31c-42be-96a4-ee4f17e77594",
+              "name": "service:gateway-frontend",
+              "color": "#26b5ce"
+            },
+            {
+              "id": "e8467a18-1c67-4517-b2ed-f4835935cd95",
+              "name": "US-11",
+              "color": "#a855f7"
+            },
+            {
+              "id": "48dfa844-b58d-4a3c-912c-e90ed66af7a8",
+              "name": "Sprint 2",
+              "color": "#7c3aed"
+            }
+          ]
+        }
+      },
+      {
         "id": "b6a9bbdb-2991-4314-a1e2-e6d9da907529",
         "identifier": "PRO-63",
         "title": "[DEVOPS-07] Publication des images conteneurisees et deploiement continu HTTPS sur VPS",
@@ -251,15 +732,19 @@
         "id": "8863b0ed-9dec-44a6-af35-6d0202af910b",
         "identifier": "PRO-62",
         "title": "[DEVOPS-06] Isolation des environnements Developpement et Production (Profils et Orchestration)",
-        "description": "Separation formelle entre l'environnement de developpement quotidien et l'environnement de production destine aux demonstrations et a l'exploitation.\n\n### Ce qu'il y a a faire :\n\n* Definir deux profils de configuration distincts pour chaque microservice : un profil developpement (journaux detailles, fonctionnement local) et un profil production (validation stricte des bases de donnees, journaux restreints, secrets externes).\n* Fournir dans le depot plateforme deux orchestrations distinctes : une pour le demarrage en integration (`dev`) et une pour la production (`prod`) tirant uniquement les images certifiees de la branche principale.\n* Restreindre l'exposition reseau en production afin qu'aucune base de donnees ni port interne de microservice ne soit accessible directement de l'exterieur.",
+        "description": "Separation formelle entre l'environnement de developpement quotidien et l'environnement de production destine aux demonstrations et a l'exploitation.\n\n### Ce qu'il y a a faire :\n\n* Definir deux profils de configuration distincts pour chaque microservice : un profil developpement (journaux detailles, fonctionnement local) et un profil production (validation stricte des bases de donnees, journaux restreints, secrets externes).\n* Fournir dans le depot plateforme deux orchestrations distinctes : une pour le demarrage en integration (`dev`) et une pour la production (`prod`) tirant uniquement les images certifiees de la branche principale.\n* Restreindre l'exposition reseau en production afin qu'aucune base de donnees ni port interne de microservice ne soit accessible directement de l'exterieur.\n* Ajouter la verification automatique de la configuration d'orchestration de developpement dans la chaine d'integration continue afin d'eviter toute regression au demarrage de la pile.",
         "estimate": 2,
         "priority": 0,
         "state": {
-          "id": "f54f7648-a945-4d50-b16f-69f9792d3696",
-          "name": "A faire (Sprint Backlog)",
-          "type": "unstarted"
+          "id": "797deca8-345e-499d-8725-f37ac762d8f1",
+          "name": "En cours (In Progress)",
+          "type": "started"
         },
-        "assignee": null,
+        "assignee": {
+          "id": "fe7c4534-dd68-4778-a718-048612a4e071",
+          "displayName": "khalil",
+          "email": "khalil.mailgeneral@gmail.com"
+        },
         "labels": {
           "nodes": [
             {
@@ -288,9 +773,9 @@
         "estimate": 2,
         "priority": 0,
         "state": {
-          "id": "797deca8-345e-499d-8725-f37ac762d8f1",
-          "name": "En cours (In Progress)",
-          "type": "started"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": {
           "id": "fe7c4534-dd68-4778-a718-048612a4e071",
@@ -359,7 +844,7 @@
         "identifier": "PRO-59",
         "title": "[US-09-T00] Passerelle de Paiement Bancaire et Traitement des Refus",
         "description": "Raccordement au service bancaire pour la validation financiere des achats du citoyen.\n\n### Ce qui a ete realise :\n\n* Emission des demandes de debit bancaire comprenant la reference de commande, le montant et les coordonnees de paiement.\n* Traitement de l'accord bancaire avec conservation de l'identifiant unique de transaction.\n* Prise en compte normalisee des motifs de refus (carte refusee, solde insuffisant) pour declencher l'annulation de la commande et la liberation des stocks.\n* Verification prioritaire par tests automatises des situations de rejet, d'erreur de paiement et d'indisponibilite du service bancaire avant le cas nominal.",
-        "estimate": null,
+        "estimate": 2,
         "priority": 1,
         "state": {
           "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
@@ -510,9 +995,9 @@
         "estimate": 1,
         "priority": 0,
         "state": {
-          "id": "f54f7648-a945-4d50-b16f-69f9792d3696",
-          "name": "A faire (Sprint Backlog)",
-          "type": "unstarted"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": {
           "id": "2bd79ef4-1c1e-421a-94f8-6b7b638ca366",
@@ -584,9 +1069,9 @@
         "estimate": 1,
         "priority": 0,
         "state": {
-          "id": "f54f7648-a945-4d50-b16f-69f9792d3696",
-          "name": "A faire (Sprint Backlog)",
-          "type": "unstarted"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": {
           "id": "2bd79ef4-1c1e-421a-94f8-6b7b638ca366",
@@ -728,13 +1213,13 @@
         "id": "3c8b2e34-760c-457d-b3fb-730771bd69a8",
         "identifier": "PRO-49",
         "title": "[US-09-T03] Tests Fonctionnels Bout-en-Bout et Scenarios de Panne 2PC",
-        "description": "Certification par tests automatises bout-en-bout de la robustesse du coordinateur de commande sur l'ensemble des parcours reels et des cas d'erreur avec verification de la persistance en base de donnees.\n\n### Ce qui a ete realise :\n\n* Parcours rupture de stock : commande bloquee des la premiere phase en cas d'indisponibilite chez un commercant (HTTP 409), aucun appel bancaire declenche, compensation du premier commercant et conservation de la commande au statut annule en base de donnees.\n* Parcours refus bancaire : rejet pour solde insuffisant (HTTP 402), restitution des stocks sur l'ensemble des commercants et persistance de l'annulation en base.\n* Parcours panne reseau ou technique : indisponibilite du service bancaire (HTTP 502), liberation des stocks et trace en base de donnees.\n* Parcours nominal et rejet de saisie : validation complete d'un panier multi-commerces (HTTP 201, commande confirmee en base) et blocage d'une requete invalide (HTTP 400) sans aucune ecriture en base.\n\n### Ce qu'il reste a faire :\n\n* Relecture croisee et fusion de la Merge Request ouverte vers la branche d'integration dev.",
+        "description": "Certification par tests automatises bout-en-bout de la robustesse du coordinateur de commande sur l'ensemble des parcours reels et des cas d'erreur avec verification de la persistance en base de donnees.\n\n### Ce qui a ete realise :\n\n* Parcours rupture de stock : commande bloquee des la premiere phase en cas d'indisponibilite chez un commercant (HTTP 409), aucun appel bancaire declenche, compensation du premier commercant et conservation de la commande au statut annule en base de donnees.\n* Parcours refus bancaire : rejet pour solde insuffisant (HTTP 402), restitution des stocks sur l'ensemble des commercants et persistance de l'annulation en base.\n* Parcours panne reseau ou technique : indisponibilite du service bancaire (HTTP 502), liberation des stocks et trace en base de donnees.\n* Parcours nominal et rejet de saisie : validation complete d'un panier multi-commerces (HTTP 201, commande confirmee en base) et blocage d'une requete invalide (HTTP 400) sans aucune ecriture en base.",
         "estimate": 1,
         "priority": 0,
         "state": {
-          "id": "797deca8-345e-499d-8725-f37ac762d8f1",
-          "name": "En cours (In Progress)",
-          "type": "started"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": {
           "id": "fe7c4534-dd68-4778-a718-048612a4e071",
@@ -765,13 +1250,13 @@
         "id": "ad671cdf-e4cb-43b4-86e5-53e6bceda40d",
         "identifier": "PRO-48",
         "title": "[US-09-T02] Gestion des Compensations et Liberation des Stocks",
-        "description": "Mise en place des mecanismes de confirmation definitive des ventes ou de restitution des produits aupres des commercants.\n\n### Ce qu'il y a a faire :\n\n* Notification de validation definitive des ventes aux commercants des validation du paiement.\n* Notification d'annulation et liberation immediate des verrous de reservation en cas de rejet bancaire ou d'abandon client.\n* Prise en compte du delai d'expiration automatique pour liberer les stocks si la transaction reste sans reponse.",
+        "description": "Mise en place des mecanismes de confirmation definitive des ventes ou de restitution des produits aupres des commercants.\n\n### Ce qui a ete realise :\n\n* Confirmation definitive des ventes aupres de chaque commercant des validation du paiement de la commande, de maniere idempotente.\n* Annulation immediate des verrous de reservation et restitution exacte des quantites en stock en cas de refus bancaire ou d'abandon, sans risque de double restitution en cas d'appel repete.\n* Liberation automatique des stocks reserves lorsque le delai maximal d'attente de la transaction est depasse.\n* Verification par tests automatises des cas d'erreur, d'expiration et de restitution en base de donnees (Merge Request ouverte vers la branche d'integration).\n\n### Ce qu'il reste a faire :\n\n* Relecture croisee par un pair et fusion dans la branche d'integration lors de la synchronisation d'equipe.",
         "estimate": 1,
         "priority": 0,
         "state": {
-          "id": "f54f7648-a945-4d50-b16f-69f9792d3696",
-          "name": "A faire (Sprint Backlog)",
-          "type": "unstarted"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": {
           "id": "fe7c4534-dd68-4778-a718-048612a4e071",
@@ -843,9 +1328,9 @@
         "estimate": 2,
         "priority": 0,
         "state": {
-          "id": "f54f7648-a945-4d50-b16f-69f9792d3696",
-          "name": "A faire (Sprint Backlog)",
-          "type": "unstarted"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": {
           "id": "40bf7df7-0a1f-4227-b3dd-4442db8f33c1",
@@ -880,9 +1365,9 @@
         "estimate": 2,
         "priority": 0,
         "state": {
-          "id": "f54f7648-a945-4d50-b16f-69f9792d3696",
-          "name": "A faire (Sprint Backlog)",
-          "type": "unstarted"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": {
           "id": "8690a512-7b8f-48df-97e2-7f6a6c0d4628",
@@ -917,9 +1402,9 @@
         "estimate": 1,
         "priority": 0,
         "state": {
-          "id": "797deca8-345e-499d-8725-f37ac762d8f1",
-          "name": "En cours (In Progress)",
-          "type": "started"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": {
           "id": "8690a512-7b8f-48df-97e2-7f6a6c0d4628",
@@ -954,9 +1439,9 @@
         "estimate": 1,
         "priority": 0,
         "state": {
-          "id": "797deca8-345e-499d-8725-f37ac762d8f1",
-          "name": "En cours (In Progress)",
-          "type": "started"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": {
           "id": "40bf7df7-0a1f-4227-b3dd-4442db8f33c1",
@@ -1065,9 +1550,9 @@
         "estimate": 1,
         "priority": 0,
         "state": {
-          "id": "f54f7648-a945-4d50-b16f-69f9792d3696",
-          "name": "A faire (Sprint Backlog)",
-          "type": "unstarted"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": {
           "id": "40bf7df7-0a1f-4227-b3dd-4442db8f33c1",
@@ -1102,9 +1587,9 @@
         "estimate": 1,
         "priority": 0,
         "state": {
-          "id": "f54f7648-a945-4d50-b16f-69f9792d3696",
-          "name": "A faire (Sprint Backlog)",
-          "type": "unstarted"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": {
           "id": "2788f319-69b3-4c03-b240-4ed79cc5e674",
@@ -1139,9 +1624,9 @@
         "estimate": 1,
         "priority": 0,
         "state": {
-          "id": "797deca8-345e-499d-8725-f37ac762d8f1",
-          "name": "En cours (In Progress)",
-          "type": "started"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": {
           "id": "2788f319-69b3-4c03-b240-4ed79cc5e674",
@@ -1176,9 +1661,9 @@
         "estimate": 1,
         "priority": 0,
         "state": {
-          "id": "f54f7648-a945-4d50-b16f-69f9792d3696",
-          "name": "A faire (Sprint Backlog)",
-          "type": "unstarted"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": {
           "id": "8690a512-7b8f-48df-97e2-7f6a6c0d4628",
@@ -1250,9 +1735,9 @@
         "estimate": 1,
         "priority": 0,
         "state": {
-          "id": "f54f7648-a945-4d50-b16f-69f9792d3696",
-          "name": "A faire (Sprint Backlog)",
-          "type": "unstarted"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": {
           "id": "8690a512-7b8f-48df-97e2-7f6a6c0d4628",
@@ -1962,9 +2447,9 @@
         "estimate": 3,
         "priority": 1,
         "state": {
-          "id": "bec74436-3935-4e5a-92e9-7ff25d090ba2",
-          "name": "Backlog (User Stories)",
-          "type": "backlog"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": null,
         "labels": {
@@ -2028,9 +2513,9 @@
         "estimate": 3,
         "priority": 1,
         "state": {
-          "id": "bec74436-3935-4e5a-92e9-7ff25d090ba2",
-          "name": "Backlog (User Stories)",
-          "type": "backlog"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": null,
         "labels": {
@@ -2061,9 +2546,9 @@
         "estimate": 3,
         "priority": 1,
         "state": {
-          "id": "bec74436-3935-4e5a-92e9-7ff25d090ba2",
-          "name": "Backlog (User Stories)",
-          "type": "backlog"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": null,
         "labels": {
@@ -2094,9 +2579,9 @@
         "estimate": 3,
         "priority": 1,
         "state": {
-          "id": "bec74436-3935-4e5a-92e9-7ff25d090ba2",
-          "name": "Backlog (User Stories)",
-          "type": "backlog"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": null,
         "labels": {
@@ -2127,9 +2612,9 @@
         "estimate": 3,
         "priority": 1,
         "state": {
-          "id": "bec74436-3935-4e5a-92e9-7ff25d090ba2",
-          "name": "Backlog (User Stories)",
-          "type": "backlog"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": null,
         "labels": {
@@ -2160,9 +2645,9 @@
         "estimate": 3,
         "priority": 1,
         "state": {
-          "id": "bec74436-3935-4e5a-92e9-7ff25d090ba2",
-          "name": "Backlog (User Stories)",
-          "type": "backlog"
+          "id": "d3e75199-35c0-48a9-a9fe-6000b3634ce2",
+          "name": "Termine (Done)",
+          "type": "completed"
         },
         "assignee": null,
         "labels": {
