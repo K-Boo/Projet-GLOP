@@ -116,3 +116,4 @@ Tout membre (et son agent) qui tire les dernieres mises a jour de `ShopLoc/` app
    * Le job `maven-verify` execute `mvn -B verify` avec blocage automatique sous 80 % de couverture lignes sur le code metier (exclusions : `**/*Application.class` et `**/dto/**`).
 3. **Gouvernance Linear Etanche** :
    * Contenu 100 % fonctionnel (zero nom de classe, zero annotation technique, zero trace d'IA ou de methodologie interne) et strictement 3 labels maximum (`US-XX` ou `DevOps`, `service:*`, `Sprint X`).
+   * Chaque ticket inclut des sa creation des **criteres de validite fonctionnelle** a cocher (`- [ ]`) exploitables par un BA/PO sans reference technique ; a la livraison, on coche simplement ces criteres (`- [x]`) sans rediger de texte decrivant ce qui a ete realise.
