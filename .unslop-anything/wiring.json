@@ -1,0 +1,788 @@
+{
+  "version": 1,
+  "targets": [
+    "microservices/shoploc-frontend/src"
+  ],
+  "items": [
+    {
+      "kind": "file",
+      "value": "microservices/shoploc-frontend/src/App.css",
+      "file": "microservices/shoploc-frontend/src/App.css",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "microservices/shoploc-frontend/src/App.tsx",
+      "file": "microservices/shoploc-frontend/src/App.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onBack setShowLogin",
+      "line": 142,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onLoginSuccess setShowLogin",
+      "line": 143,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onCustomerTabChange setCustomerTab",
+      "line": 295,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onMerchantTabChange setMerchantTab",
+      "line": 299,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onOpenCart setIsCartOpen",
+      "line": 303,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onOpenAuth setIsCartOpen",
+      "line": 304,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onLogout handleLogout",
+      "line": 308,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onLocateMe locateMe",
+      "line": 312,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSelectCity setCity",
+      "line": 315,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onRetry reloadSessionData",
+      "line": 334,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onLocateMe locateMe",
+      "line": 339,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onUpdateQuantity handleUpdateQuantity",
+      "line": 343,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onAddToCart handleAddToCart",
+      "line": 344,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onOrderSuccess handleOrderSuccess",
+      "line": 345,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onRequireLogin setIsCartOpen",
+      "line": 346,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onCloseCart setIsCartOpen",
+      "line": 351,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onRefresh handleManualRefreshProfile",
+      "line": 361,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onBackToShop setCustomerTab",
+      "line": 362,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onUpdateStock handleUpdateStock",
+      "line": 371,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onCompleteOrder handleCompleteOrder",
+      "line": 380,
+      "file": "microservices/shoploc-frontend/src/App.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "microservices/shoploc-frontend/src/components/CustomerProfilePage.tsx",
+      "file": "microservices/shoploc-frontend/src/components/CustomerProfilePage.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onBackToShop",
+      "line": 97,
+      "file": "microservices/shoploc-frontend/src/components/CustomerProfilePage.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setTab",
+      "line": 178,
+      "file": "microservices/shoploc-frontend/src/components/CustomerProfilePage.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setTab",
+      "line": 188,
+      "file": "microservices/shoploc-frontend/src/components/CustomerProfilePage.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onRefresh",
+      "line": 198,
+      "file": "microservices/shoploc-frontend/src/components/CustomerProfilePage.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onBackToShop",
+      "line": 219,
+      "file": "microservices/shoploc-frontend/src/components/CustomerProfilePage.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "profile-info-heading",
+      "line": 134,
+      "file": "microservices/shoploc-frontend/src/components/CustomerProfilePage.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "orders-heading",
+      "line": 172,
+      "file": "microservices/shoploc-frontend/src/components/CustomerProfilePage.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "microservices/shoploc-frontend/src/components/LoginPage.tsx",
+      "file": "microservices/shoploc-frontend/src/components/LoginPage.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onChange onChange",
+      "line": 49,
+      "file": "microservices/shoploc-frontend/src/components/LoginPage.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onToggleVisibility",
+      "line": 54,
+      "file": "microservices/shoploc-frontend/src/components/LoginPage.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onBack",
+      "line": 158,
+      "file": "microservices/shoploc-frontend/src/components/LoginPage.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onBack",
+      "line": 191,
+      "file": "microservices/shoploc-frontend/src/components/LoginPage.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick switchMode",
+      "line": 208,
+      "file": "microservices/shoploc-frontend/src/components/LoginPage.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick switchMode",
+      "line": 219,
+      "file": "microservices/shoploc-frontend/src/components/LoginPage.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSubmit handleSubmit",
+      "line": 239,
+      "file": "microservices/shoploc-frontend/src/components/LoginPage.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setEmail",
+      "line": 256,
+      "file": "microservices/shoploc-frontend/src/components/LoginPage.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setPassword",
+      "line": 267,
+      "file": "microservices/shoploc-frontend/src/components/LoginPage.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onToggleVisibility setShowPassword",
+      "line": 271,
+      "file": "microservices/shoploc-frontend/src/components/LoginPage.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setConfirmPassword",
+      "line": 287,
+      "file": "microservices/shoploc-frontend/src/components/LoginPage.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onToggleVisibility setShowConfirmPassword",
+      "line": 291,
+      "file": "microservices/shoploc-frontend/src/components/LoginPage.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "login-email",
+      "line": 250,
+      "file": "microservices/shoploc-frontend/src/components/LoginPage.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "login-password",
+      "line": 264,
+      "file": "microservices/shoploc-frontend/src/components/LoginPage.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "register-confirm-password",
+      "line": 284,
+      "file": "microservices/shoploc-frontend/src/components/LoginPage.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "microservices/shoploc-frontend/src/components/MerchantOrderDashboard.tsx",
+      "file": "microservices/shoploc-frontend/src/components/MerchantOrderDashboard.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setFilter",
+      "line": 104,
+      "file": "microservices/shoploc-frontend/src/components/MerchantOrderDashboard.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setFilter",
+      "line": 114,
+      "file": "microservices/shoploc-frontend/src/components/MerchantOrderDashboard.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setSearchQuery",
+      "line": 132,
+      "file": "microservices/shoploc-frontend/src/components/MerchantOrderDashboard.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setInputCodes",
+      "line": 219,
+      "file": "microservices/shoploc-frontend/src/components/MerchantOrderDashboard.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onKeyDown handleValidate",
+      "line": 222,
+      "file": "microservices/shoploc-frontend/src/components/MerchantOrderDashboard.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleValidate",
+      "line": 238,
+      "file": "microservices/shoploc-frontend/src/components/MerchantOrderDashboard.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx",
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onSubmit resultsRef.current.scrollIntoView",
+      "line": 309,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setSearchQuery",
+      "line": 321,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setSearchQuery",
+      "line": 327,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onLocateMe",
+      "line": 350,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setViewMode",
+      "line": 379,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setViewMode",
+      "line": 391,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onLocateMe",
+      "line": 402,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setOnlyAvailable",
+      "line": 421,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setMerchantFilter",
+      "line": 444,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setSelectedCategory",
+      "line": 457,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setSearchQuery",
+      "line": 486,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onRetry onRetry",
+      "line": 508,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setMerchantFilter",
+      "line": 562,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onAdd onAddToCart",
+      "line": 579,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onDecrease onUpdateQuantity",
+      "line": 580,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onAdd onAddToCart",
+      "line": 596,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onDecrease onUpdateQuantity",
+      "line": 597,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onRetry onRetry",
+      "line": 613,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick showMerchantProducts",
+      "line": 652,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onCloseCart",
+      "line": 672,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onCloseCart",
+      "line": 689,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onCloseCart",
+      "line": 709,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onDecrease onUpdateQuantity",
+      "line": 759,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onIncrease onUpdateQuantity",
+      "line": 760,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onUpdateQuantity",
+      "line": 769,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setSimulateFailure",
+      "line": 805,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick handleCheckout",
+      "line": 820,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onRequireLogin",
+      "line": 830,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setConfirmedOrder",
+      "line": 851,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setConfirmedOrder",
+      "line": 889,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onRetry",
+      "line": 931,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onDecrease",
+      "line": 958,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onIncrease",
+      "line": 968,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onAdd",
+      "line": 1020,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onDecrease onDecrease",
+      "line": 1030,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onIncrease onAdd",
+      "line": 1031,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "hero-search",
+      "line": 317,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "catalog-results",
+      "line": 475,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "cart-title",
+      "line": 699,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "id",
+      "value": "confirm-title",
+      "line": 863,
+      "file": "microservices/shoploc-frontend/src/components/MultiStoreCart.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "microservices/shoploc-frontend/src/components/Navbar.tsx",
+      "file": "microservices/shoploc-frontend/src/components/Navbar.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setIsLocationMenuOpen",
+      "line": 91,
+      "file": "microservices/shoploc-frontend/src/components/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setIsLocationMenuOpen",
+      "line": 112,
+      "file": "microservices/shoploc-frontend/src/components/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onLocateMe",
+      "line": 122,
+      "file": "microservices/shoploc-frontend/src/components/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onSelectCity",
+      "line": 145,
+      "file": "microservices/shoploc-frontend/src/components/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onSelectCity",
+      "line": 156,
+      "file": "microservices/shoploc-frontend/src/components/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onSubmit onSelectCity",
+      "line": 168,
+      "file": "microservices/shoploc-frontend/src/components/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setCityDraft",
+      "line": 180,
+      "file": "microservices/shoploc-frontend/src/components/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onCustomerTabChange",
+      "line": 205,
+      "file": "microservices/shoploc-frontend/src/components/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onCustomerTabChange",
+      "line": 230,
+      "file": "microservices/shoploc-frontend/src/components/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onCustomerTabChange",
+      "line": 240,
+      "file": "microservices/shoploc-frontend/src/components/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onOpenCart",
+      "line": 260,
+      "file": "microservices/shoploc-frontend/src/components/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onOpenAuth",
+      "line": 277,
+      "file": "microservices/shoploc-frontend/src/components/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onMerchantTabChange",
+      "line": 292,
+      "file": "microservices/shoploc-frontend/src/components/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onMerchantTabChange",
+      "line": 301,
+      "file": "microservices/shoploc-frontend/src/components/Navbar.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onLogout",
+      "line": 319,
+      "file": "microservices/shoploc-frontend/src/components/Navbar.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "microservices/shoploc-frontend/src/components/ProductArtwork.tsx",
+      "file": "microservices/shoploc-frontend/src/components/ProductArtwork.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "microservices/shoploc-frontend/src/components/StockManager.tsx",
+      "file": "microservices/shoploc-frontend/src/components/StockManager.tsx",
+      "line": 1
+    },
+    {
+      "kind": "handler",
+      "value": "onClick setSelectedCategory",
+      "line": 64,
+      "file": "microservices/shoploc-frontend/src/components/StockManager.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setSearchTerm",
+      "line": 83,
+      "file": "microservices/shoploc-frontend/src/components/StockManager.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onUpdateStock onUpdateStock",
+      "line": 94,
+      "file": "microservices/shoploc-frontend/src/components/StockManager.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onUpdateStock",
+      "line": 165,
+      "file": "microservices/shoploc-frontend/src/components/StockManager.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onChange setDraft",
+      "line": 177,
+      "file": "microservices/shoploc-frontend/src/components/StockManager.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onBlur commitDraft",
+      "line": 178,
+      "file": "microservices/shoploc-frontend/src/components/StockManager.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onKeyDown e.currentTarget.blur",
+      "line": 179,
+      "file": "microservices/shoploc-frontend/src/components/StockManager.tsx"
+    },
+    {
+      "kind": "handler",
+      "value": "onClick onUpdateStock",
+      "line": 187,
+      "file": "microservices/shoploc-frontend/src/components/StockManager.tsx"
+    },
+    {
+      "kind": "file",
+      "value": "microservices/shoploc-frontend/src/context/AuthSessionContext.tsx",
+      "file": "microservices/shoploc-frontend/src/context/AuthSessionContext.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "microservices/shoploc-frontend/src/hooks/useBrowserLocation.ts",
+      "file": "microservices/shoploc-frontend/src/hooks/useBrowserLocation.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "microservices/shoploc-frontend/src/index.css",
+      "file": "microservices/shoploc-frontend/src/index.css",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "microservices/shoploc-frontend/src/main.tsx",
+      "file": "microservices/shoploc-frontend/src/main.tsx",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "microservices/shoploc-frontend/src/services/api.ts",
+      "file": "microservices/shoploc-frontend/src/services/api.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "microservices/shoploc-frontend/src/services/location.ts",
+      "file": "microservices/shoploc-frontend/src/services/location.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "microservices/shoploc-frontend/src/services/merchantVisual.ts",
+      "file": "microservices/shoploc-frontend/src/services/merchantVisual.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "microservices/shoploc-frontend/src/services/mockData.ts",
+      "file": "microservices/shoploc-frontend/src/services/mockData.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "microservices/shoploc-frontend/src/types/api.ts",
+      "file": "microservices/shoploc-frontend/src/types/api.ts",
+      "line": 1
+    },
+    {
+      "kind": "file",
+      "value": "microservices/shoploc-frontend/src/types/index.ts",
+      "file": "microservices/shoploc-frontend/src/types/index.ts",
+      "line": 1
+    }
+  ]
+}
